@@ -60,8 +60,8 @@ uv run pytest                        # offline, on a synthetic fixture
 ## Findings
 
 From one run on 31 December 2026: six hours of the stream, 15:25 to 21:25 UTC, 566,981 page edits and
-creations. This is one
-afternoon and evening on New Year's Eve, not a typical day.
+creations. This is one afternoon and
+evening on New Year's Eve, not a typical day.
 
 - **Bots made 36% of edits** (203,421 of 566,601 counted in windows), very unevenly: 99.9% on
   Korean Wikisource, 80.5% on Arabic Wikipedia, 51.7% on Commons, 11.9% on English Wikipedia.
