@@ -1,0 +1,74 @@
+:ok
+
+event: message
+id: pos-0
+data: {"meta":{"id":"e1","dt":"2026-01-01T10:00:00Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":100,"rev_dt":"2026-01-01T10:00:00Z","editor":{"user_text":"Alice","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-1
+data: {"meta":{"id":"e2","dt":"2026-01-01T10:00:20Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":200,"rev_dt":"2026-01-01T10:00:20Z","editor":{"user_text":"Carol","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-2
+data: {"meta":{"id":"e3","dt":"2026-01-01T10:00:30Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":3,"page_title":"Bot_page","namespace_id":0},"revision":{"rev_id":300,"rev_dt":"2026-01-01T10:00:30Z","editor":{"user_text":"HelperBot","is_bot":true,"is_temp":false}}}
+
+event: message
+id: pos-3
+data: {"meta":{"id":"e4","dt":"2026-01-01T10:01:00Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":101,"rev_dt":"2026-01-01T10:01:00Z","editor":{"user_text":"Bob","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-4
+data: {"meta":{"id":"e5","dt":"2026-01-01T10:01:30Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":102,"rev_dt":"2026-01-01T10:01:30Z","editor":{"user_text":"Alice","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":101}}}
+
+event: message
+id: pos-5
+data: {"meta":{"id":"e6","dt":"2026-01-01T10:01:40Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":201,"rev_dt":"2026-01-01T10:01:40Z","editor":{"user_text":"~2026-1","is_bot":false,"is_temp":true}}}
+
+event: message
+id: pos-6
+data: {"meta":{"id":"e7","dt":"2026-01-01T10:01:50Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":202,"rev_dt":"2026-01-01T10:01:50Z","editor":{"user_text":"Carol","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":201}}}
+
+event: message
+id: pos-7
+data: {"meta":{"id":"e8","dt":"2026-01-01T10:02:30Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":103,"rev_dt":"2026-01-01T10:02:30Z","editor":{"user_text":"Bob","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":102}}}
+
+event: message
+id: pos-8
+data: {"meta":{"id":"e9","dt":"2026-01-01T10:02:40Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":203,"rev_dt":"2026-01-01T10:02:40Z","editor":{"user_text":"~2026-1","is_bot":false,"is_temp":true}}}
+
+event: message
+id: pos-9
+data: {"meta":{"id":"e10","dt":"2026-01-01T10:02:50Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":204,"rev_dt":"2026-01-01T10:02:50Z","editor":{"user_text":"Dave","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":203}}}
+
+event: message
+id: pos-10
+data: {"meta":{"id":"e11","dt":"2026-01-01T10:03:20Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":104,"rev_dt":"2026-01-01T10:03:20Z","editor":{"user_text":"Alice","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":103}}}
+
+event: message
+id: pos-11
+data: {"meta":{"id":"e12","dt":"2026-01-01T10:03:30Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":205,"rev_dt":"2026-01-01T10:03:30Z","editor":{"user_text":"~2026-1","is_bot":false,"is_temp":true}}}
+
+event: message
+id: pos-12
+data: {"meta":{"id":"e13","dt":"2026-01-01T10:03:40Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":2,"page_title":"Vandalised_page","namespace_id":0},"revision":{"rev_id":206,"rev_dt":"2026-01-01T10:03:40Z","editor":{"user_text":"Carol","is_bot":false,"is_temp":false},"revert":{"method":"undo","rev_reverted_newest_id":205}}}
+
+event: message
+id: pos-13
+data: {"meta":{"id":"e14","dt":"2026-01-01T10:05:00Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":3,"page_title":"Bot_page","namespace_id":0},"revision":{"rev_id":301,"rev_dt":"2026-01-01T10:05:00Z","editor":{"user_text":"HelperBot","is_bot":true,"is_temp":false}}}
+
+event: message
+id: pos-14
+data: {"meta":{"id":"e15","dt":"2026-01-01T10:05:01Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":3,"page_title":"Bot_page","namespace_id":0},"revision":{"rev_id":302,"rev_dt":"2026-01-01T10:00:10Z","editor":{"user_text":"Erin","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-15
+data: {"meta":{"id":"e4","dt":"2026-01-01T10:01:00Z","domain":"en.wikipedia.org"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":1,"page_title":"Disputed_page","namespace_id":0},"revision":{"rev_id":101,"rev_dt":"2026-01-01T10:01:00Z","editor":{"user_text":"Bob","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-16
+data: {"meta":{"id":"e16","dt":"2026-01-01T10:05:10Z","domain":"en.wikipedia.org"},"page_change_kind":"delete","wiki_id":"enwiki","page":{"page_id":4,"page_title":"Deleted_page","namespace_id":0},"revision":{"rev_id":400,"rev_dt":"2026-01-01T10:05:10Z","editor":{"user_text":"Admin","is_bot":false,"is_temp":false}}}
+
+event: message
+id: pos-17
+data: {"meta":{"id":"e17","dt":"2026-01-01T10:05:20Z","domain":"canary"},"page_change_kind":"edit","wiki_id":"enwiki","page":{"page_id":5,"page_title":"Canary","namespace_id":0},"revision":{"rev_id":500,"rev_dt":"2026-01-01T10:05:20Z","editor":{"user_text":"canary","is_bot":false,"is_temp":false}}}
+
