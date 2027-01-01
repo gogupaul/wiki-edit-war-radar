@@ -1,5 +1,7 @@
 # Wikimedia edit war radar
 
+![Wikimedia edit war radar: headline result](docs/banner.png)
+
 **Question:** right now, which Wikipedia (and sister project) pages are being fought over, and how
 much of the editing is done by bots rather than people?
 
